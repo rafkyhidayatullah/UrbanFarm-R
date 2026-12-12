@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="UrbanFarm - Berkebun di Kota, Panen di Rumah. Pelajari urban farming dan panduan berkebun di perkotaan.">
+  <meta name="theme-color" content="#173f2a">
+  <title>Quotation | UrbanFarm</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+
+  <script src='js/quotation.js' defer></script>
+</head>
+<body>
+  <button class="menu-toggle" id="menuToggle" aria-label="Buka navigasi" aria-expanded="false">☰</button>
+  <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="index.html">
+    <img src="images/logourbanfarm.png" alt="Logo UrbanFarm" class="brand-logo">
+    </a>
+    <div class="sidebar-label">MENU UTAMA</div>
+    <nav class="main-nav" aria-label="Navigasi utama"><a class="nav-link " href="index.html"><span class="nav-icon">⌂</span><span>Home</span></a>
+<a class="nav-link " href="about.html"><span class="nav-icon">◉</span><span>About</span></a>
+<a class="nav-link " href="challenges.html"><span class="nav-icon">⚑</span><span>Challenges</span></a>
+<a class="nav-link " href="solutions.html"><span class="nav-icon">✦</span><span>Solutions</span></a>
+<a class="nav-link " href="plants.html"><span class="nav-icon">♧</span><span>Plant Catalog</span></a>
+<a class="nav-link " href="guide.html"><span class="nav-icon">☷</span><span>Gardening Guide</span></a>
+<a class="nav-link " href="gallery.html"><span class="nav-icon">▧</span><span>Gallery</span></a>
+<a class="nav-link active" href="quotation.html"><span class="nav-icon">✉</span><span>Quotation</span></a></nav>
+    <div class="sidebar-bottom"><div class="sidebar-mini-icon">🌿</div><strong>Mulai dari rumah</strong><p>Ruang kecil juga bisa menjadi tempat tumbuh.</p><span class="sidebar-version">URBANFARM • 2026</span></div>
+  </aside>
+  <main class="main-content">
+    <header class="topbar"><div><span class="topbar-kicker">URBAN FARMING EDUCATION</span><span class="topbar-page">Quotation</span></div><div class="topbar-status"><span></span> Belajar • Menanam • Bertumbuh</div></header>
+    <div class="page-content">
+<section class="page-hero"><span class="eyebrow">Kami ingin mendengar pendapatmu</span><h1>Pesan & <span>Saran</span></h1><p>Punya pertanyaan, masukan, atau ide untuk pengembangan UrbanFarm? Sampaikan melalui formulir berikut.</p></section>
+<div class="contact-layout"><div class="contact-aside"><span class="contact-icon">💬</span><h2>Setiap masukan berarti</h2><p>Masukan dari pengunjung dapat membantu kami menyusun informasi yang lebih mudah dipahami dan bermanfaat.</p><div class="contact-note"><strong>Catatan</strong><p>"Setiap bulir yang dipanen hari ini adalah bukti dari dedikasi, inovasi, dan kerja keras di atas tanah yang tak pernah ingkar janji."</p></div></div>
+<form class="contact-form" id="contactForm" novalidate><div class="form-row"><label for="visitorName">Nama</label><input id="visitorName" name="name" type="text" placeholder="Masukkan nama" required minlength="2"></div><div class="form-row"><label for="visitorEmail">Email</label><input id="visitorEmail" name="email" type="email" placeholder="nama@email.com" required></div><div class="form-row"><label for="visitorTopic">Topik pesan</label><select id="visitorTopic" name="topic" required><option value="">Pilih topik</option><option>Pertanyaan</option><option>Saran</option><option>Kerja sama</option><option>Lainnya</option></select></div><div class="form-row"><label for="visitorMessage">Pesan</label><textarea id="visitorMessage" name="message" rows="5" placeholder="Tuliskan pesan atau saranmu..." required minlength="10"></textarea></div><button class="btn btn-primary" type="submit">Periksa Pesan <span>↗</span></button><p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p></form></div>
+</div>
+    <footer class="site-footer"><div><a class="footer-brand" href="index.html">🌱 UrbanFarm</a><p>Berkebun di Kota, Panen di Rumah.</p></div><span>© 2026 UrbanFarm. Dibuat untuk media edukasi.</span></footer>
+  </main>
+</body>
+</html>
